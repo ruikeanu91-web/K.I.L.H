@@ -42,16 +42,19 @@ def trouver_itineraire(depart, arrivee):
     return None
 
 
+
 # Test de l'algorithme
 
-depart = "Chatelet"
-arrivee = "Opera"
+if __name__ == "__main__":
+    depart = "Chatelet"
+    arrivee = "Opera"
 
-itineraire = trouver_itineraire(depart, arrivee)
+    itineraire = trouver_itineraire(depart, arrivee)
 
-if itineraire is not None:
-    print("Itineraire trouve :")
-    print(" -> ".join(itineraire))
-    print("Nombre de stations :", len(itineraire))
-else:
-    print("Aucun itineraire trouve.")
+    if itineraire is not None:
+        print("Itineraire trouve :")
+        print(" -> ".join(itineraire))
+        print("Nombre de stations :", len(itineraire))
+    else:
+        print("Aucun itineraire trouve.")
+
